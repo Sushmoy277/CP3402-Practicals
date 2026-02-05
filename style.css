@@ -1,0 +1,75 @@
+/* =========================
+   Global styles
+========================= */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+}
+
+p {
+  font-size: 1.05rem;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+/* =========================
+   Sections
+========================= */
+
+.section {
+  margin-top: 3rem;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0b5ed7;
+}
+
+/* =========================
+   Forms
+========================= */
+
+form {
+  background-color: #ffffff;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
